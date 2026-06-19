@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 580" width="800" height="580">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f2fdf6"/>
+      <stop offset="100%" stop-color="#d8f0e4"/>
+    </linearGradient>
+    <linearGradient id="hdr" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ea580c"/>
+      <stop offset="100%" stop-color="#be123c"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="580" fill="url(#bg)"/>
+  <circle cx="680" cy="350" r="200" fill="rgba(34,197,94,.05)"/>
+  <circle cx="120" cy="480" r="140" fill="rgba(34,197,94,.04)"/>
+  <rect width="800" height="82" fill="url(#hdr)"/>
+  <rect width="800" height="4" fill="#fbbf24"/>
+  <ellipse cx="42" cy="45" rx="22" ry="27" fill="rgba(251,191,36,.2)"/>
+  <ellipse cx="42" cy="50" rx="14" ry="18" fill="rgba(249,115,22,.35)"/>
+  <ellipse cx="42" cy="56" rx="8" ry="11" fill="rgba(220,38,38,.45)"/>
+  <text x="74" y="36" font-family="Impact,'Arial Black',sans-serif" font-size="13" fill="rgba(255,255,255,.9)" letter-spacing="2">SAMBAL BAKAR</text>
+  <text x="74" y="60" font-family="Impact,'Arial Black',sans-serif" font-size="22" fill="#fbbf24" letter-spacing="3">ON FIRE</text>
+  <text x="785" y="54" font-family="Impact,'Arial Black',sans-serif" font-size="34" fill="white" text-anchor="end" letter-spacing="1">OUR MENU</text>
+  <rect width="800" height="3" y="82" fill="rgba(251,191,36,.25)"/>
+  <text x="20" y="220" font-family="Impact,'Arial Black',sans-serif" font-size="160" fill="rgba(34,197,94,.07)">M</text>
+  <text x="400" y="190" font-family="Impact,'Arial Black',sans-serif" font-size="82" fill="#1a1a1a" text-anchor="middle" letter-spacing="5">MINUMAN</text>
+  <rect x="40" y="210" width="720" height="2" fill="#b8dbc8" rx="1"/>
+  <text x="760" y="238" font-family="Arial,sans-serif" font-size="13" fill="#aaa" text-anchor="end" font-weight="600">RM</text>
+  <!-- Row 1 -->
+  <rect x="40" y="244" width="720" height="42" fill="rgba(34,197,94,.04)" rx="3"/>
+  <text x="58" y="270" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#1a1a1a">Mojito fire extinguisher (1/2 lit, with ice)</text>
+  <text x="752" y="270" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#ea580c" text-anchor="end" font-weight="700">9.90</text>
+  <!-- Row 2 -->
+  <text x="58" y="308" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#1a1a1a">Mojito fire extinguisher (1/2 lit, no ice)</text>
+  <text x="752" y="308" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#ea580c" text-anchor="end" font-weight="700">12.90</text>
+  <!-- Row 3 -->
+  <rect x="40" y="320" width="720" height="42" fill="rgba(34,197,94,.04)" rx="3"/>
+  <text x="58" y="346" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#1a1a1a">Jus Avocado</text>
+  <text x="752" y="346" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#ea580c" text-anchor="end" font-weight="700">9.90</text>
+  <!-- Row 4 -->
+  <text x="58" y="384" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#1a1a1a">Soda gembira on fire</text>
+  <text x="752" y="384" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#ea580c" text-anchor="end" font-weight="700">6.90</text>
+  <!-- Row 5 -->
+  <rect x="40" y="396" width="720" height="42" fill="rgba(34,197,94,.04)" rx="3"/>
+  <text x="58" y="422" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#1a1a1a">Flavtte – susu kentai mamak</text>
+  <text x="752" y="422" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#ea580c" text-anchor="end" font-weight="700">6.90</text>
+  <!-- Row 6 -->
+  <text x="58" y="460" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#1a1a1a">Sirap ais</text>
+  <text x="752" y="460" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#ea580c" text-anchor="end" font-weight="700">3.60</text>
+  <!-- Row 7 -->
+  <rect x="40" y="472" width="720" height="42" fill="rgba(34,197,94,.04)" rx="3"/>
+  <text x="58" y="498" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#1a1a1a">Teh botol</text>
+  <text x="752" y="498" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#ea580c" text-anchor="end" font-weight="700">3.60</text>
+  <!-- Row 8 -->
+  <text x="58" y="538" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#1a1a1a">Air mineral</text>
+  <text x="752" y="538" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#ea580c" text-anchor="end" font-weight="700">3.00</text>
+  <rect x="1" y="1" width="798" height="578" fill="none" stroke="#b8dbc8" stroke-width="2"/>
+</svg>

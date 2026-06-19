@@ -23,7 +23,7 @@ const categories: Category[] = [
     id: 'ayam',
     label: 'Ayam',
     emoji: '🍗',
-    image: '/images/menu-ayam.jpg',
+    image: '/images/menu-ayam.svg',
     items: [
       { name: 'Set Ayam Goreng', price: 14.90, popular: true, desc: 'Crispy fried chicken with sambal & rice' },
       { name: 'Set Ayam Popcorn', price: 11.90, desc: 'Bite-sized crunchy popcorn chicken with sambal' },
@@ -35,7 +35,7 @@ const categories: Category[] = [
     id: 'ikan',
     label: 'Ikan & Seafood',
     emoji: '🐟',
-    image: '/images/menu-ikan.jpg',
+    image: '/images/menu-ikan.svg',
     items: [
       { name: 'Set Talapia Terbang', price: 19.90, popular: true, desc: 'Whole crispy tilapia with sambal & rice' },
       { name: 'Set Udang Harimau', price: 28.90, popular: true, desc: 'Grilled tiger prawns with sambal & sides' },
@@ -47,7 +47,7 @@ const categories: Category[] = [
     id: 'daging',
     label: 'Daging',
     emoji: '🥩',
-    image: '/images/menu-daging.jpg',
+    image: '/images/menu-daging.svg',
     items: [
       { name: 'Set Iga Bakar (Tulang Rusuk)', price: 30.90, popular: true, desc: 'BBQ beef ribs, flame-grilled to perfection with sambal & rice' },
       { name: 'Set Daging Dendang', price: 18.00, desc: 'Spiced slow-cooked dendang beef with sambal & rice' },
@@ -57,7 +57,7 @@ const categories: Category[] = [
     id: 'sambal',
     label: 'Sambal',
     emoji: '🌶️',
-    image: '/images/sambal-varieties.jpg',
+    image: '/images/sambal-varieties.svg',
     items: [
       { name: 'Sambal On Fire (Sambal Merah)', price: 3.20, popular: true, desc: 'Our signature blazing red sambal — bold and fiery' },
       { name: 'Sambal Hejo (Sambal Hijau)', price: 3.20, desc: 'Fresh green sambal with a vibrant, tangy kick' },
@@ -70,7 +70,7 @@ const categories: Category[] = [
     id: 'minuman',
     label: 'Minuman',
     emoji: '🥤',
-    image: '/images/menu-minuman.jpg',
+    image: '/images/menu-minuman.svg',
     items: [
       { name: 'Mojito Fire Extinguisher (½ lit, with ice)', price: 9.90, popular: true, desc: 'Cool down with our signature fire-style mojito' },
       { name: 'Mojito Fire Extinguisher (½ lit, no ice)', price: 12.90, desc: 'Full-strength mojito, no ice version' },

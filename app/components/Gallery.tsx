@@ -4,7 +4,7 @@ import Image from 'next/image'
 
 const galleryItems = [
   {
-    src: '/images/menu-ayam.jpg',
+    src: '/images/menu-ayam.svg',
     alt: 'Ayam Menu',
     label: 'Ayam',
     emoji: '🍗',
@@ -12,7 +12,7 @@ const galleryItems = [
     gradient: 'from-amber-900/50 to-orange-900/40',
   },
   {
-    src: '/images/menu-ikan.jpg',
+    src: '/images/menu-ikan.svg',
     alt: 'Ikan & Seafood Menu',
     label: 'Ikan & Seafood',
     emoji: '🐟',
@@ -20,7 +20,7 @@ const galleryItems = [
     gradient: 'from-blue-900/40 to-cyan-900/30',
   },
   {
-    src: '/images/menu-daging.jpg',
+    src: '/images/menu-daging.svg',
     alt: 'Daging Menu',
     label: 'Daging',
     emoji: '🥩',
@@ -28,7 +28,7 @@ const galleryItems = [
     gradient: 'from-red-900/50 to-orange-900/40',
   },
   {
-    src: '/images/sambal-varieties.jpg',
+    src: '/images/sambal-varieties.svg',
     alt: 'Sambal Varieties',
     label: 'Sambal Selection',
     emoji: '🌶️',
@@ -36,7 +36,7 @@ const galleryItems = [
     gradient: 'from-red-900/50 to-rose-900/40',
   },
   {
-    src: '/images/menu-minuman.jpg',
+    src: '/images/menu-minuman.svg',
     alt: 'Minuman Menu',
     label: 'Minuman',
     emoji: '🥤',
